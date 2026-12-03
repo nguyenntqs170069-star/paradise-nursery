@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b5caba"/><stop offset="1" stop-color="#748d68"/></linearGradient>
+    <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#72885b"/><stop offset="1" stop-color="#395b3d"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1440v900H0z"/>
+  <circle cx="1120" cy="175" r="125" fill="#e9d9a0" opacity=".6"/>
+  <path d="M0 650q380-90 720 0t720-10v260H0z" fill="url(#floor)"/>
+  <path d="M820 480l255-290 250 290" fill="none" stroke="#e6e3cf" stroke-width="18" opacity=".75"/>
+  <path d="M900 480V307m340 173V302m-165-115v395" stroke="#e6e3cf" stroke-width="13" opacity=".65"/>
+  <path d="M880 475h380v200H880z" fill="#dce4c4" fill-opacity=".27" stroke="#dce4c4" stroke-opacity=".65" stroke-width="12"/>
+  <g fill="#2f7045" stroke="#1c5134" stroke-width="6">
+    <path d="M850 810q-130-210-25-260 97 60 25 260z"/>
+    <path d="M850 810q80-215 160-160 8 107-160 160z"/>
+    <path d="M1140 875q-100-350-10-380 120 65 10 380z"/>
+    <path d="M1140 875q40-305 170-280 18 135-170 280z"/>
+    <path d="M1430 900q-120-330-55-400 115 20 55 400z"/>
+    <path d="M1430 900q20-220 105-190 5 95-105 190z"/>
+  </g>
+  <g fill="#5d9a5c" opacity=".85">
+    <ellipse cx="215" cy="720" rx="165" ry="60"/>
+    <ellipse cx="550" cy="790" rx="235" ry="54"/>
+    <ellipse cx="1180" cy="735" rx="170" ry="48"/>
+  </g>
+</svg>
